@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profil - Ramassage Déchets</title>
+  <link rel="stylesheet" href="profil.css" />
+</head>
+<body>
+  <header>
+    <h1>Profil Utilisateur</h1>
+  </header>
+
+  <main>
+    <section class="user-info">
+      <h2>Informations personnelles</h2>
+      <p><strong>Nom :</strong> Moussa Hane</p>
+      <p><strong>Quartier :</strong> Médina</p>
+    </section>
+
+    <section class="preferences">
+      <h2>Paramètres de notification</h2>
+      <form id="preferences-form">
+        <label>
+          <input type="checkbox" id="email" checked />
+          E-mail
+        </label>
+        <label>
+          <input type="checkbox" id="sms" />
+          SMS
+        </label>
+        <label>
+          <input type="checkbox" id="push" checked />
+          Push
+        </label>
+        <button type="submit" class="save-btn">Sauvegarder</button>
+      </form>
+    </section>
+
+    <div id="confirmation" class="hidden">
+      ✅ Préférences mises à jour avec succès !
+    </div>
+  </main>
+
+  <footer>
+    <nav>
+      <ul class="nav-bar">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="notifications.html">Notifications</a></li>
+        <li><a href="signalement.html">Signalement</a></li>
+        <li><a href="profil.html" class="active">Profil</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+  <script src="profil.js"></script>
+</body>
+</html>

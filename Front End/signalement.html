@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signalement - Ramassage Déchets</title>
+  <link rel="stylesheet" href="signalement.css" />
+</head>
+<body>
+  <header>
+    <h1>Signalement</h1>
+  </header>
+
+  <main>
+    <form class="report-form" id="report-form">
+      <label for="description">Description du problème :</label>
+      <textarea id="description" required></textarea>
+
+      <label for="location">Localisation :</label>
+      <input type="text" id="location" placeholder="Ex: Quartier Médina" required />
+
+      <label for="photo">Ajouter une photo :</label>
+      <input type="file" id="photo" accept="image/*" />
+
+      <button type="submit" class="send-btn">Envoyer</button>
+    </form>
+
+    <div id="confirmation" class="hidden">
+      ✅ Votre signalement a été envoyé avec succès !
+    </div>
+  </main>
+
+  <footer>
+    <nav>
+      <ul class="nav-bar">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="notifications.html">Notifications</a></li>
+        <li><a href="signalement.html" class="active">Signalement</a></li>
+        <li><a href="profil.html">Profil</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+  <script src="signalement.js"></script>
+</body>
+</html>
